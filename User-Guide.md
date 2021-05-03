@@ -17,6 +17,6 @@ Once the libraries are installed, you can run the application by invoking the "s
 
 The first time you run the application, your command line should show something like this as it creates the default data and accounts: 
 
-![Commandline](<img width="806" alt="Screen Shot 2021-05-02 at 3 58 19 PM" src="https://user-images.githubusercontent.com/33890391/116835704-54ed1b00-ab5f-11eb-9222-2dd148781832.png">)
+<img width="806" alt="Screen Shot 2021-05-02 at 3 58 19 PM" src="https://user-images.githubusercontent.com/33890391/116835847-f2e0e580-ab5f-11eb-859d-1fa4475258aa.png">
 
 After, you can go to your localhost pointed to 3000 and the application will be displayed [here](http://localhost:3000/)!
